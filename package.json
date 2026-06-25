@@ -1,0 +1,44 @@
+{
+  "name": "diceware-pass-gen",
+  "version": "1.0.0",
+  "description": "Generate strong, memorable diceware passphrases from the EFF large wordlist (7776 words) with computed entropy. CLI + library, zero dependencies, cryptographically secure.",
+  "keywords": [
+    "diceware",
+    "passphrase",
+    "password",
+    "password-generator",
+    "passphrase-generator",
+    "eff",
+    "wordlist",
+    "entropy",
+    "security",
+    "crypto",
+    "cli"
+  ],
+  "homepage": "https://www.pwdfortress.com/en/tools/password-generator",
+  "bugs": {
+    "url": "https://github.com/ricco020/diceware-pass-gen/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ricco020/diceware-pass-gen.git"
+  },
+  "license": "MIT",
+  "author": "ricco020",
+  "main": "lib/index.js",
+  "bin": {
+    "diceware-pass-gen": "bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}

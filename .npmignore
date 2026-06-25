@@ -1,0 +1,5 @@
+test/
+eff_large.txt
+.env
+.env.local
+.github/
